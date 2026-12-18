@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>KAYU.DOWNLOAD — media space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div><div class="orb orb-a"></div><div class="orb orb-b"></div>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">K</span><span>KAYU<span class="blue">.</span>DOWNLOAD</span></a><span class="status"><i></i> MEDIA TOOL / 01</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR PERSONAL MEDIA SPACE</div>
+      <h1>Take your media<br><span class="gradient">everywhere.</span></h1>
+      <p class="sub">A clean space for video previews and downloads of media you own or are allowed to save.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><span class="tiny-label">01 / SOURCE</span><h2>Drop a link.</h2></div><span class="pill">URL INPUT</span></div>
+      <form id="urlForm">
+        <div class="input-wrap"><span class="link-icon">↗</span><input id="urlInput" type="url" placeholder="Paste a YouTube or direct video URL..." autocomplete="url" required><button type="submit" class="preview-btn">LOAD PREVIEW <span>↗</span></button></div>
+      </form>
+      <div class="hint">YouTube links show a preview. Downloads are available for direct media files you have permission to save.</div>
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+    <section id="previewSection" class="preview-section hidden">
+      <div class="section-line"><span class="tiny-label">02 / PREVIEW</span><span class="line"></span><span id="sourceType" class="pill">VIDEO</span></div>
+      <div class="preview-card">
+        <div id="mediaFrame" class="media-frame"><div class="placeholder"><span>▶</span><p>Your preview will appear here</p></div></div>
+        <div class="preview-meta"><div><span class="tiny-label">CURRENT SELECTION</span><h3 id="videoTitle">Video preview</h3><p id="videoDesc">Preview loaded from your link.</p></div><a id="openSource" class="open-link" href="#" target="_blank" rel="noopener">OPEN SOURCE ↗</a></div>
+        <div id="downloadArea" class="download-area hidden"><div><b>Direct media file detected</b><small>Save only content you own or are authorized to download.</small></div><a id="downloadLink" class="download-btn" href="#" target="_blank" rel="noopener">OPEN / SAVE FILE ↓</a></div>
+      </div>
+    </section>
+    <section class="notes"><div class="note"><span>✳</span><div><b>4K ready</b><p>Resolution depends on the original file and source.</p></div></div><div class="note"><span>⌁</span><div><b>Minimal by design</b><p>No clutter. Just the tools you need.</p></div></div><div class="note"><span>◈</span><div><b>Permission first</b><p>Respect copyright and platform rules.</p></div></div></section>
+  </main>
+  <footer><span>© 2026 KAYU.DOWNLOAD</span><span>BUILT FOR YOUR MEDIA FLOW <b>●</b></span></footer>
+  <script src="script.js"></script>
+</body></html>
